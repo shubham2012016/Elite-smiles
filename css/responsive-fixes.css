@@ -1,0 +1,121 @@
+/* Global Responsive & UX Enhancements for Dentist Website Template */
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img, video, iframe, svg {
+  max-width: 100%;
+}
+
+/* Native dark styling for selects & date pickers on dark sections */
+.bg-dark-950 select,
+.bg-dark-900 select,
+.bg-dark-950 input[type="date"],
+.bg-dark-900 input[type="date"],
+#appointmentModal select,
+#appointmentModal input[type="date"] {
+  color-scheme: dark;
+}
+
+.bg-dark-950 select option,
+.bg-dark-900 select option,
+#appointmentModal select option {
+  background-color: #111111;
+  color: #f8f9fa;
+}
+
+/* Light-background form select options (e.g. contact page) */
+.bg-white select,
+.bg-dark-50 select,
+.bg-white input[type="date"],
+.bg-dark-50 input[type="date"] {
+  color-scheme: light;
+}
+
+/* Ensure footer is never hidden behind the mobile sticky quick-action dock */
+@media (max-width: 1023px) {
+  footer {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+/* Safe area support for mobile sticky bar */
+.mobile-action-dock {
+  padding-bottom: max(0.65rem, env(safe-area-inset-bottom, 0px));
+}
+
+/* Scrollable mobile menu on short/landscape viewports */
+#mobileMenu {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Modal scroll safety on small viewports */
+#appointmentModal {
+  overflow-y: auto;
+}
+#appointmentModal #modalContent {
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+}
+
+/* Desktop Floating Quick Action Dock tooltips */
+.floating-dock-btn {
+  position: relative;
+}
+.floating-dock-btn .dock-tooltip {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  background: rgba(10, 10, 10, 0.95);
+  color: #f8f9fa;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+.floating-dock-btn:hover .dock-tooltip,
+.floating-dock-btn:focus-visible .dock-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* Touch-friendly tap targets on mobile */
+@media (max-width: 767px) {
+  button, a, input, select, textarea {
+    min-height: 40px;
+  }
+  header nav a, .top-utility-bar a {
+    min-height: auto;
+  }
+}
+
+/* Before/After slider touch reliability */
+.ba-container {
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Form error state */
+.field-error-msg {
+  color: #f87171;
+  font-size: 12px;
+  margin-top: 6px;
+  font-weight: 500;
+}

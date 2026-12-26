@@ -1,0 +1,176 @@
+{
+  "_instructions": "Edit ONLY this file when customizing this template for a new dental clinic. All 8 pages update automatically.",
+  "clinic": {
+    "name": "Elite Smiles",
+    "fullBrandTitle": "Elite Smiles Orthodontics",
+    "monogram": "E",
+    "tagline": "Aesthetics & Implants",
+    "shortTagline": "Aesthetics",
+    "description": "Paschim Vihar's premier destination for MDS-certified orthodontics, invisible aligners, and precision implantology.",
+    "badgeText": "DCI Registered Specialist",
+    "appointmentNotice": "Strictly by Appointment",
+    "copyrightYear": "2026"
+  },
+  "doctor": {
+    "fullName": "Dr. Vikram Sharma",
+    "shortName": "Dr. Sharma",
+    "credentials": "MDS Orthodontics & Dentofacial Orthopedics",
+    "experience": "14+ Years Clinical Excellence",
+    "photo": "assets/doctor.webp"
+  },
+  "location": {
+    "street": "Main Club Road, Paschim Vihar",
+    "locality": "Paschim Vihar",
+    "city": "Delhi",
+    "fullCity": "New Delhi",
+    "pincode": "110063",
+    "fullAddress": "Main Club Road, Paschim Vihar, New Delhi, Delhi - 110063",
+    "parkingNote": "Dedicated patient parking available.",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Main+Club+Road+Paschim+Vihar+New+Delhi+110063",
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d14004.939886292352!2d77.0858169168926!3d28.675132338167527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d046f5eb8a1ad%3A0x6b6d5102ab3c139c!2sPaschim%20Vihar%2C%20Delhi!5e0!3m2!1sen!2sin!4v1714000000000!5m2!1sen!2sin"
+  },
+  "contact": {
+    "phoneDisplay": "+91 96436 05267",
+    "phoneHref": "+919643605267",
+    "whatsappNumber": "919643605267",
+    "whatsappDefaultMessage": "Hello, I would like to book a dental consultation.",
+    "email": "info@elitesmiles.in",
+    "consultEmail": "consult@elitesmiles.in"
+  },
+  "hours": [
+    {
+      "days": "Mon - Sat",
+      "time": "10:00 AM - 8:00 PM",
+      "highlight": false
+    },
+    {
+      "days": "Sunday",
+      "time": "By Appointment",
+      "highlight": true
+    }
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/",
+    "facebook": "https://www.facebook.com/",
+    "youtube": "https://www.youtube.com/",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Main+Club+Road+Paschim+Vihar+New+Delhi+110063"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "index.html",
+      "key": "index"
+    },
+    {
+      "label": "Services",
+      "href": "services.html",
+      "key": "services"
+    },
+    {
+      "label": "Invisalign",
+      "href": "invisalign.html",
+      "key": "invisalign"
+    },
+    {
+      "label": "Dental Implants",
+      "href": "dental-implants.html",
+      "key": "dental-implants"
+    },
+    {
+      "label": "Results",
+      "href": "results.html",
+      "key": "results"
+    },
+    {
+      "label": "Reviews",
+      "href": "reviews.html",
+      "key": "reviews"
+    },
+    {
+      "label": "About",
+      "href": "about.html",
+      "key": "about"
+    },
+    {
+      "label": "Contact",
+      "href": "contact.html",
+      "key": "contact"
+    }
+  ],
+  "treatments": [
+    {
+      "id": "invisalign",
+      "name": "Invisible Aligners (Invisalign)",
+      "category": "Orthodontics",
+      "duration": "6 - 18 Months",
+      "priceNote": "0% EMI Available",
+      "pageUrl": "invisalign.html"
+    },
+    {
+      "id": "dental-implants",
+      "name": "Permanent Dental Implants",
+      "category": "Implantology",
+      "duration": "Single Visit Placement",
+      "priceNote": "Lifetime Implant Warranty",
+      "pageUrl": "dental-implants.html"
+    },
+    {
+      "id": "braces",
+      "name": "Aesthetic / Ceramic Braces",
+      "category": "Orthodontics",
+      "duration": "12 - 18 Months",
+      "priceNote": "Flexible Plans",
+      "pageUrl": "services.html"
+    },
+    {
+      "id": "full-mouth",
+      "name": "Full Mouth Reconstruction",
+      "category": "Implantology & Prosthodontics",
+      "duration": "Custom Clinical Plan",
+      "priceNote": "3D Digital Planning",
+      "pageUrl": "dental-implants.html"
+    },
+    {
+      "id": "smile-makeover",
+      "name": "Cosmetic Smile Makeover / Veneers",
+      "category": "Cosmetic Dentistry",
+      "duration": "2 - 3 Visits",
+      "priceNote": "Digital Smile Preview",
+      "pageUrl": "services.html"
+    },
+    {
+      "id": "root-canal",
+      "name": "Painless Root Canal & Crown",
+      "category": "Endodontics",
+      "duration": "Single Sitting",
+      "priceNote": "Microscopic Precision",
+      "pageUrl": "services.html"
+    },
+    {
+      "id": "general-consultation",
+      "name": "General Specialist Consultation & 3D Scan",
+      "category": "Diagnostics",
+      "duration": "30 Mins",
+      "priceNote": "Includes Digital Assessment",
+      "pageUrl": "contact.html"
+    }
+  ],
+  "booking": {
+    "modalTitle": "Book Your Consultation",
+    "modalSubtitle": "Select your treatment and preferred slot. Submitting opens a pre-filled WhatsApp message directly with our clinic.",
+    "submitButtonText": "Send Booking via WhatsApp",
+    "timeSlots": [
+      "Morning (10:00 AM - 1:00 PM)",
+      "Afternoon (1:00 PM - 5:00 PM)",
+      "Evening (5:00 PM - 8:00 PM)",
+      "Flexible / First Available Slot"
+    ],
+    "whatsappGreeting": "Hello {{clinicName}}, I would like to book an appointment.",
+    "whatsappClosing": "Please confirm my appointment slot. Thank you!"
+  },
+  "seo": {
+    "siteUrl": "https://elitesmiles.in",
+    "ogImage": "assets/og-image.jpg",
+    "favicon": "assets/logo.ico"
+  }
+}
